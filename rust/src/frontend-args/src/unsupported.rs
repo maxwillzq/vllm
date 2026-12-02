@@ -187,7 +187,7 @@ pub struct UnsupportedArgs {
 
 /// Warn about each [`Noop`] argument of `T` set in the `--args-json` object
 /// `args`, as the CLI value parser does.
-pub(crate) fn warn_noops<T: Args>(args: &serde_json::Map<String, serde_json::Value>) {
+pub fn warn_noops<T: Args>(args: &serde_json::Map<String, serde_json::Value>) {
     let cmd = T::augment_args(clap::Command::new("noops"));
     let noop = std::any::TypeId::of::<Noop>();
     for arg in cmd.get_arguments() {
