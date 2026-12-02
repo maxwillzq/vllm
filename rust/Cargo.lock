@@ -5346,6 +5346,7 @@ dependencies = [
  "vllm-build-info",
  "vllm-chat",
  "vllm-engine-core-client",
+ "vllm-frontend-args",
  "vllm-llm",
  "vllm-managed-engine",
  "vllm-mm-cache",
@@ -5397,6 +5398,26 @@ dependencies = [
  "tracing-subscriber",
  "vllm-metrics",
  "zeromq",
+]
+
+[[package]]
+name = "vllm-frontend-args"
+version = "0.1.0"
+dependencies = [
+ "clap",
+ "educe",
+ "itertools 0.16.0",
+ "serde",
+ "serde_json",
+ "serde_path_to_error",
+ "serde_with",
+ "thiserror-ext",
+ "tracing",
+ "vllm-chat",
+ "vllm-engine-core-client",
+ "vllm-server",
+ "vllm-text",
+ "vllm-tracing",
 ]
 
 [[package]]
