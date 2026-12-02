@@ -33,6 +33,7 @@ vllm-bench.workspace = true
 vllm-build-info.workspace = true
 vllm-chat.workspace = true
 vllm-engine-core-client.workspace = true
+vllm-frontend-args.workspace = true
 vllm-managed-engine.workspace = true
 vllm-mm-cache.workspace = true
 vllm-remote-llm.workspace = true

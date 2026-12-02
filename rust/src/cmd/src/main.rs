@@ -207,7 +207,7 @@ async fn async_main(cli: Cli) -> Result<()> {
             let client_handshake_address = (!args.headless
                 && topology.frontend_engine_start_index() != 0)
                 .then(frontend_ipc_handshake_address);
-            let mm_cache_config = args.runtime.mm_shm_cache_config(&topology);
+            let mm_cache_config = args.mm_shm_cache_config(&topology);
             let engine_config = args.to_managed_engine_config(
                 handshake_port,
                 &topology,

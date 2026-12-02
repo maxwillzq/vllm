@@ -3723,7 +3723,7 @@ fn managed_mm_cache(
 ) -> (Option<vllm_mm_cache::MmCacheConfig>, Vec<String>) {
     args.check_mm_shm_cache_support().unwrap();
     let topology = topology(args);
-    let shm = args.runtime.mm_shm_cache_config(&topology);
+    let shm = args.mm_shm_cache_config(&topology);
     let engine = args.to_managed_engine_config(5555, &topology, None, shm.as_ref());
     (shm, engine.python_args)
 }
